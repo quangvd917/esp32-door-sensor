@@ -1,0 +1,5 @@
+# Cấu hình riêng: chứa mật khẩu WiFi, MQTT, token Telegram
+user_config.h
+.pio/
+.vscode/
+.DS_Store
